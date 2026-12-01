@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Cardmarket API at `https://api.crawlora.net/api/v1`. It exposes 5 endpoints covering game and catalogue discovery, product lookup, and price guides; it does not call or scrape Cardmarket directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-ruby-pricing)
+
 ## Install
 
 ```ruby

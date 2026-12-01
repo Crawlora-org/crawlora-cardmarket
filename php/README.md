@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Cardmarket API at `https://api.crawlora.net/api/v1`. It exposes 5 endpoints covering game and catalogue discovery, product lookup, and price guides. It does not call or scrape Cardmarket directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-pricing)
+
 ## Install
 
 ```sh
