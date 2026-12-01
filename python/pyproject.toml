@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-cardmarket"
 version = "0.1.0"
-description = "Crawlora Cardmarket API client with 5 endpoints for game and catalogue discovery, product lookup, and price guides"
+description = "Python client for Crawlora's hosted Cardmarket API. Access game and catalogue discovery, product lookup, and price guides."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "cardmarket", "cardmarket-api", "cardmarket-scraper", "cardmarket-data", "cardmarket-game-catalogue-discovery", "cardmarket-product-lookup", "cardmarket-price-guides"]
 requires-python = ">=3.10"

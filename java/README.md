@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted Cardmarket API. It exposes 5 endpoints covering game and catalogue discovery, product lookup, and price guides. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-java-pricing)
+
 ## Install
 
 ```xml

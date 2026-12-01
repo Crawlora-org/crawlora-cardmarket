@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-cardmarket"
   spec.version = Crawlora::Cardmarket::VERSION
   spec.summary = "Cardmarket API client for Crawlora (5 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Cardmarket API. Covers game and catalogue discovery, product lookup, and price guides across 5 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Cardmarket API. Access game and catalogue discovery, product lookup, and price guides. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -1,6 +1,6 @@
 {
   "name": "crawlora/cardmarket",
-  "description": "Crawlora Cardmarket API client with 5 endpoints for game and catalogue discovery, product lookup, and price guides",
+  "description": "PHP client for Crawlora's hosted Cardmarket API. Access game and catalogue discovery, product lookup, and price guides.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -38,6 +38,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-cardmarket",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=cardmarket-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-cardmarket/blob/main/php/README.md"
   }
 }
